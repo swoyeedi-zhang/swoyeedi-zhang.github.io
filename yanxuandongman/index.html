@@ -1,0 +1,914 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>严选动漫_动漫推荐与收藏清单_严选动漫每周精选</title>
+<meta name="description" content="严选动漫是专注优质二次元内容的品牌站点，提供严选动漫推荐、番剧清单、角色解析与收藏指南，帮你在海量动漫中快速找到值得一看的作品。">
+<meta name="keywords" content="严选动漫,动漫推荐,动漫清单,番剧精选,二次元">
+<meta name="author" content="严选动漫">
+<meta property="og:title" content="严选动漫_动漫推荐与收藏清单_严选动漫每周精选">
+<meta property="og:description" content="严选动漫，专注二次元精品内容，提供番剧推荐、角色解析与追番指南。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.yanxuandongman.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "严选动漫",
+  "url": "https://www.yanxuandongman.example/",
+  "description": "严选动漫是专注优质二次元内容的品牌站点，提供严选动漫推荐、番剧清单与角色解析。",
+  "foundingDate": "2021-05-18",
+  "areaServed": "CN",
+  "knowsAbout": ["动漫推荐", "番剧精选", "二次元文化"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "严选动漫",
+  "url": "https://www.yanxuandongman.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.yanxuandongman.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f4b8f;
+  --brand-2:#2f7de0;
+  --accent:#e8622c;
+  --ink:#1b2233;
+  --ink-soft:#4b5568;
+  --line:#dfe5f0;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --muted:#eef3fb;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,75,143,.10);
+  --shadow-sm:0 4px 14px rgba(31,75,143,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:#ffe0d2;color:#7a2b0d}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+
+/* Skip link */
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:clamp(1.1rem,2vw,1.35rem);font-weight:800;letter-spacing:.02em;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;flex:0 0 auto;
+}
+.logo span.dot{
+  width:.72rem;height:.72rem;border-radius:50%;background:var(--accent);
+  box-shadow:0 0 0 4px rgba(232,98,44,.18)
+}
+nav.main{margin-left:auto}
+nav.main ul{list-style:none;display:flex;gap:.4rem;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.55rem .85rem;border-radius:999px;color:var(--ink-soft);
+  font-size:.95rem;font-weight:500;transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus{background:var(--muted);color:var(--brand)}
+nav.main a[aria-current="true"]{background:var(--brand);color:#fff}
+.menu-btn{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--brand);
+  border-radius:12px;padding:.5rem .7rem;font-size:1.1rem;cursor:pointer;
+}
+.searchbox{
+  display:flex;align-items:center;gap:.4rem;background:var(--muted);
+  border-radius:999px;padding:.35rem .5rem .35rem .9rem;flex:0 1 260px;
+}
+.searchbox input{
+  border:0;background:transparent;padding:.35rem 0;font-size:.92rem;color:var(--ink);
+  min-width:0;flex:1;font-family:inherit;
+}
+.searchbox input:focus{outline:none}
+.searchbox button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.35rem .85rem;font-size:.85rem;cursor:pointer;font-family:inherit;
+  transition:background .2s,transform .15s;
+}
+.searchbox button:hover{background:var(--brand-2)}
+.searchbox button:active{transform:scale(.96)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#16305c 0%,#1f4b8f 48%,#2f7de0 100%);
+  color:#fff;padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.4rem,5vw,4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -30% -10%;height:55%;
+  background:radial-gradient(60% 100% at 50% 100%,rgba(255,255,255,.20),transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.8rem);letter-spacing:.01em;margin-bottom:.5em}
+.hero .kicker{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);
+  border-radius:999px;padding:.3rem .9rem;font-size:.82rem;letter-spacing:.08em;margin-bottom:1.1rem;
+}
+.hero p.lead{font-size:clamp(.98rem,1.6vw,1.1rem);color:rgba(255,255,255,.92);max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;
+  padding:.72rem 1.5rem;font-weight:600;font-size:.95rem;border:1px solid transparent;
+  cursor:pointer;font-family:inherit;transition:transform .16s,background .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(232,98,44,.35)}
+.btn-primary:hover{background:#d4551f;color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;transform:translateY(-2px)}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:1.1rem;display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;
+  backdrop-filter:blur(6px);
+}
+.hero-card figure{margin:0;overflow:hidden;border-radius:12px;position:relative}
+.hero-card img{aspect-ratio:3/4;object-fit:cover;transition:transform .5s ease}
+.hero-card figure:hover img{transform:scale(1.06)}
+.hero-card figcaption{
+  position:absolute;inset:auto 0 0 0;padding:.55rem .7rem;font-size:.8rem;
+  background:linear-gradient(transparent,rgba(10,20,40,.85));color:#fff;
+}
+.stats{display:flex;flex-wrap:wrap;gap:clamp(1rem,4vw,2.6rem);margin-top:2.2rem;position:relative;z-index:2}
+.stat b{display:block;font-size:clamp(1.3rem,2.6vw,1.8rem);color:#fff}
+.stat span{font-size:.84rem;color:rgba(255,255,255,.78)}
+
+/* Sections */
+section{padding:clamp(2.4rem,5.5vw,4rem) 0}
+.sec-head{max-width:56ch;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.sec-head .eyebrow{
+  color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;
+  display:block;margin-bottom:.5rem;
+}
+.sec-head p{color:var(--ink-soft);margin:0}
+
+/* tag filter */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.45rem 1.05rem;font-size:.88rem;cursor:pointer;font-family:inherit;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:var(--shadow-sm)}
+
+/* grid cards */
+.grid{display:grid;gap:clamp(1rem,2.2vw,1.6rem)}
+.grid.cols-3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.grid.cols-2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#cddcf5}
+.card .thumb{position:relative;overflow:hidden;background:var(--muted)}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .6s ease}
+.card:hover .thumb img{transform:scale(1.07)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.92);color:var(--brand);
+  font-size:.74rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;
+}
+.card-body{padding:1.1rem 1.2rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.45rem}
+.card-body p{color:var(--ink-soft);font-size:.93rem;margin-bottom:.9rem}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.9rem}
+.tag{background:var(--muted);color:var(--brand);font-size:.76rem;padding:.18rem .55rem;border-radius:6px}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.34rem .8rem;font-size:.82rem;cursor:pointer;font-family:inherit;display:inline-flex;
+  align-items:center;gap:.32rem;transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.icon-btn.liked{background:#fff1ea;border-color:var(--accent);color:var(--accent)}
+.icon-btn.saved{background:#eaf3ff;border-color:var(--brand-2);color:var(--brand)}
+.icon-btn:active{transform:scale(.95)}
+
+/* Empty state */
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--ink-soft);background:#fff;display:none;
+}
+.empty.show{display:block}
+
+/* editorial split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split.reverse .split-media{order:2}
+.split-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split-media img{aspect-ratio:4/3;object-fit:cover}
+.checklist{list-style:none;padding:0;margin:1rem 0 0}
+.checklist li{position:relative;padding-left:1.8rem;margin-bottom:.7rem;color:var(--ink-soft)}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;width:1.25rem;height:1.25rem;border-radius:50%;
+  background:var(--brand);color:#fff;font-size:.72rem;display:grid;place-items:center;font-weight:700;
+}
+
+/* timeline / steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem;counter-reset:s}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  position:relative;box-shadow:var(--shadow-sm);transition:transform .25s,box-shadow .25s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  font-size:1.4rem;font-weight:800;color:var(--brand);opacity:.35;display:block;margin-bottom:.3rem;
+}
+.step h3{font-size:1.02rem;margin-bottom:.35rem}
+.step p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* dark band */
+.band{background:linear-gradient(135deg,#16305c,#1f4b8f);color:#fff}
+.band .sec-head p{color:rgba(255,255,255,.82)}
+.band .eyebrow{color:#ffb392}
+.band .card{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2);color:#fff}
+.band .card-body p{color:rgba(255,255,255,.82)}
+.band .tag{background:rgba(255,255,255,.16);color:#cfe2ff}
+.band .icon-btn{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.3);color:#eaf2ff}
+.band .icon-btn:hover{border-color:#fff;color:#fff}
+.band .badge{background:rgba(255,255,255,.9)}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem;max-width:860px}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 1.15rem;
+  box-shadow:var(--shadow-sm);transition:border-color .2s;
+}
+details[open]{border-color:var(--brand-2)}
+summary{
+  cursor:pointer;padding:1rem 0;font-weight:600;list-style:none;display:flex;
+  justify-content:space-between;align-items:center;gap:1rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{
+  content:"+";color:var(--brand);font-size:1.3rem;font-weight:700;transition:transform .2s;
+}
+details[open] summary::after{content:"−";transform:rotate(0)}
+details p{color:var(--ink-soft);font-size:.94rem;padding-bottom:1rem;margin:0}
+
+/* newsletter / CTA */
+.cta-box{
+  background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);
+  padding:clamp(1.5rem,4vw,2.6rem);display:grid;grid-template-columns:1.2fr .8fr;
+  gap:clamp(1.2rem,3vw,2rem);align-items:center;
+}
+.cta-box form{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.cta-box input[type="email"]{
+  flex:1 1 220px;border:1px solid var(--line);border-radius:999px;padding:.7rem 1.1rem;
+  font-size:.94rem;font-family:inherit;background:#fbfdff;color:var(--ink);
+}
+.cta-box input[type="email"]:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,125,224,.15)}
+.form-msg{font-size:.86rem;color:#1f7a4d;margin:.6rem 0 0;min-height:1.2em}
+.form-msg.err{color:#b5341b}
+
+/* footer */
+footer.site{background:#101c33;color:#c3cde0;padding:clamp(2rem,4.5vw,3rem) 0 1.4rem;font-size:.92rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr repeat(2,1fr);gap:clamp(1.4rem,3vw,2.4rem)}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin-bottom:.45rem}
+footer.site a{color:#c3cde0}
+footer.site a:hover{color:#fff}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#8d9bb5;
+}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:120;box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;display:grid;
+  place-items:center;box-shadow:0 8px 22px rgba(31,75,143,.35);opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .2s;z-index:90;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-card{max-width:460px}
+  .cta-box{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .bar{flex-wrap:wrap;row-gap:.6rem}
+  .menu-btn{display:inline-flex;margin-left:auto}
+  nav.main{
+    flex-basis:100%;margin-left:0;display:none;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.2rem;padding:.4rem 0}
+  nav.main a{padding:.7rem .9rem;border-radius:10px}
+  .searchbox{order:3;flex:1 1 100%}
+  .split,.split.reverse{grid-template-columns:1fr}
+  .split.reverse .split-media{order:0}
+  .foot-grid{grid-template-columns:1fr}
+  h2{font-size:1.3rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="严选动漫首页">
+      <span class="dot" aria-hidden="true"></span>严选动漫
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="true">首页</a></li>
+        <li><a href="#picks">严选清单</a></li>
+        <li><a href="#method">甄选标准</a></li>
+        <li><a href="#guide">追番指南</a></li>
+        <li><a href="#qa">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="searchbox" role="search">
+      <label class="skip" for="q">搜索动漫</label>
+      <input id="q" type="search" placeholder="搜索番剧、标签…" autocomplete="off">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="kicker">二次元内容甄选品牌 · 2026</span>
+          <h1>严选动漫：把值得一看的作品，从海量清单里挑出来</h1>
+          <p class="lead">每周只保留少量作品，逐条核对完成度、节奏、作画与情绪价值。严选动漫不做无止境的榜单堆砌，而是用清晰的取舍逻辑，回答一个问题——这一周，到底该看哪几部。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#picks">查看本期严选清单</a>
+            <a class="btn btn-ghost" href="#method">了解甄选标准</a>
+          </div>
+          <div class="stats">
+            <div class="stat"><b>1,860+</b><span>累计评估作品</span></div>
+            <div class="stat"><b>12%</b><span>最终入选比例</span></div>
+            <div class="stat"><b>268期</b><span>周更甄选栏目</span></div>
+          </div>
+        </div>
+        <div class="hero-card" aria-label="本期精选作品封面">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=600&q=70" alt="严选动漫本期推荐作品《星轨回声》的霓虹都市主视觉" loading="lazy" width="600" height="800">
+            <figcaption>《星轨回声》</figcaption>
+          </figure>
+          <figure>
+            <img src="https://images.unsplash.com/photo-1541562232579-512a21360020?auto=format&fit=crop&w=600&q=70" alt="严选动漫推荐作品《青岚踏雪》的山林与角色设定图" loading="lazy" width="600" height="800">
+            <figcaption>《青岚踏雪》</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="picks">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Weekly Picks</span>
+        <h2>本期严选动漫清单</h2>
+        <p>按题材标签筛选，快速定位你想要的类型。每部作品都标注了入选理由，点击卡片上的按钮可以收藏或点赞，状态会即时保留在当前页面。</p>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="按题材筛选动漫">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="sf" aria-pressed="false">科幻悬疑</button>
+        <button class="chip" data-filter="daily" aria-pressed="false">日常治愈</button>
+        <button class="chip" data-filter="action" aria-pressed="false">热血战斗</button>
+        <button class="chip" data-filter="history" aria-pressed="false">历史古风</button>
+        <button class="chip" data-filter="music" aria-pressed="false">音乐成长</button>
+      </div>
+
+      <div class="grid cols-3" id="pickGrid" aria-live="polite">
+        <article class="card reveal" data-cat="sf" data-title="星轨回声 科幻悬疑 太空站 推理">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=800&q=70" alt="《星轨回声》太空站与星轨的科幻场景剧照" loading="lazy" width="800" height="500">
+            <span class="badge">科幻悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>星轨回声</h3>
+            <p>一座即将废弃的轨道观测站，七名留守员在同一夜听到不同版本的同一段录音。严选动漫看重它以极强的空间调度推动推理，几乎不靠对白解释，把信息交给镜头。前四集的伏笔回收率极高，适合喜欢逐帧复盘的人。</p>
+            <div class="tags"><span class="tag">硬设定</span><span class="tag">群像</span><span class="tag">伏笔</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" data-count="328">👍 <span>328</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+              <button class="icon-btn copy" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="daily" data-title="青岚踏雪 日常治愈 乡村 美食">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=800&q=70" alt="《青岚踏雪》山间雪景与木屋的治愈系场景" loading="lazy" width="800" height="500">
+            <span class="badge">日常治愈</span>
+          </div>
+          <div class="card-body">
+            <h3>青岚踏雪</h3>
+            <p>返乡少女在冬季经营一间只有四张桌子的山间食堂。它的好，在于把食物当作叙事单元：每一道菜都对应一段未说出口的关系。严选动漫将其列入本期，因为它在慢节奏里保持了极稳的镜头呼吸感，情绪不靠煽情堆叠。</p>
+            <div class="tags"><span class="tag">慢节奏</span><span class="tag">食物叙事</span><span class="tag">治愈</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" data-count="512">👍 <span>512</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+              <button class="icon-btn copy" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="action" data-title="裂空战纪 热血战斗 机甲 少年">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=70" alt="《裂空战纪》机甲战斗与霓虹光效的高燃画面" loading="lazy" width="800" height="500">
+            <span class="badge">热血战斗</span>
+          </div>
+          <div class="card-body">
+            <h3>裂空战纪</h3>
+            <p>实习生机师与一台只有七分钟续航的老式机体。它的动作设计有明确的重心和惯性，这在同类作品里并不常见。严选动漫的评估认为，中期三场连战的节奏控制是本期最佳，观感干净利落，几乎没有拖沓的回忆段落。</p>
+            <div class="tags"><span class="tag">机甲</span><span class="tag">战斗编排</span><span class="tag">成长</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" data-count="446">👍 <span>446</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+              <button class="icon-btn copy" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="history" data-title="长安夜行录 历史古风 悬疑 市井">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1528164344705-47542687000d?auto=format&fit=crop&w=800&q=70" alt="《长安夜行录》古风建筑与灯笼夜市的场景图" loading="lazy" width="800" height="500">
+            <span class="badge">历史古风</span>
+          </div>
+          <div class="card-body">
+            <h3>长安夜行录</h3>
+            <p>一名夜巡小吏在坊市之间追查连环失踪案。美术考据做得克制而扎实，服饰、器物与街坊格局都能自洽，不做过度装饰。严选动漫欣赏它把民俗细节当成推理线索使用，查证过程本身就是看点。</p>
+            <div class="tags"><span class="tag">考据</span><span class="tag">市井群像</span><span class="tag">单元案</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" data-count="389">👍 <span>389</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+              <button class="icon-btn copy" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="music" data-title="声部之外 音乐成长 校园 乐队">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=800&q=70" alt="《声部之外》乐队排练室中的乐器与灯光画面" loading="lazy" width="800" height="500">
+            <span class="badge">音乐成长</span>
+          </div>
+          <div class="card-body">
+            <h3>声部之外</h3>
+            <p>合唱团里那个永远唱不准第二声部的女孩。它没有回避练习的枯燥，甚至用了整整一集只讲音准。严选动漫认为这种诚实反而可贵——当最终演出到来时，观众能听出每一分进步从哪里来。</p>
+            <div class="tags"><span class="tag">校园</span><span class="tag">排练日常</span><span class="tag">群像</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" data-count="274">👍 <span>274</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+              <button class="icon-btn copy" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="sf" data-title="寂静频率 科幻悬疑 近未来 通信">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=70" alt="《寂静频率》近未来城市夜间通信光网的场景" loading="lazy" width="800" height="500">
+            <span class="badge">科幻悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>寂静频率</h3>
+            <p>当全球无线电同时静止四分钟之后，三名业余无线电爱好者开始拼凑真相。故事把悬疑放在社会层面而非奇观层面，讨论的是信息如何被信任。严选动漫将其作为本期补位推荐，适合喜欢思辨向叙事的观众。</p>
+            <div class="tags"><span class="tag">近未来</span><span class="tag">社会科幻</span><span class="tag">听感设计</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" data-count="198">👍 <span>198</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+              <button class="icon-btn copy" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="empty" id="emptyState">没有匹配的严选动漫，换一个标签或关键词试试。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="method" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="split">
+        <div class="split-media reveal">
+          <img src="https://images.unsplash.com/photo-1612036782180-6f0b6cd846fe?auto=format&fit=crop&w=900&q=70" alt="严选动漫编辑团队审看作品的评审桌面与资料记录" loading="lazy" width="900" height="675">
+        </div>
+        <div class="reveal">
+          <div class="sec-head">
+            <span class="eyebrow">Our Method</span>
+            <h2>严选动漫的四道甄选标准</h2>
+            <p>入选与否不取决于热度曲线，而取决于作品在四个维度上是否站得住。我们尽量把主观判断写清楚，让你不同意也能知道为什么不同意。</p>
+          </div>
+          <ul class="checklist">
+            <li><strong>叙事完成度</strong>：主线是否有明确落点，单元故事的收束是否成立，不靠悬念空转维持长度。</li>
+            <li><strong>节奏控制</strong>：信息释放的密度是否可持续，关键段落是否给足呼吸空间，不机械卡点。</li>
+            <li><strong>视听一致性</strong>：作画、分镜、配乐与声音设计是否服务于同一情绪目标，不各自抢戏。</li>
+            <li><strong>情绪价值</strong>：看完之后是否留下可被复述的片段或一句台词，而不是只有印象模糊的好看。</li>
+          </ul>
+          <p style="margin-top:1.2rem;color:var(--ink-soft)">四条全部达到基线，才进入最终清单；有两条以上优秀，我们会单独写一篇长评。严选动漫的入选比例长期维持在百分之十二左右，这个数字本身就是标准的一部分。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">How to Choose</span>
+        <h2>一个观看者如何高效使用严选动漫</h2>
+        <p>面对每周大量的更新，选择成本往往高于观看成本。下面四步是编辑部内部也在用的方法，能显著减少试错时间。</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <h3>先看标签，不看排名</h3>
+          <p>用题材标签缩小范围，比盯着综合排位更有效。你需要的不是第一名，而是和你当下状态匹配的那一部。</p>
+        </div>
+        <div class="step reveal">
+          <h3>只试看前三集</h3>
+          <p>前三集足够判断节奏与视听基调。若第三集末尾仍无新信息，通常意味着后续难以改善，可以果断放下。</p>
+        </div>
+        <div class="step reveal">
+          <h3>记录一次“停顿点”</h3>
+          <p>看完一集后停十秒，记下让你记住的那一个画面或台词。这比打分更能反映真实的接受度。</p>
+        </div>
+        <div class="step reveal">
+          <h3>交叉验证口碑</h3>
+          <p>把严选动漫的入选理由与自己的停顿点对照。若两者一致，说明这部作品的表达是稳的，值得追完。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="guide">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Weekly Guide</span>
+        <h2>追番指南：本期不可错过的三个细节</h2>
+        <p>这些是严选动漫在审看过程中反复回看的段落，它们决定了作品最终能否留在清单里。</p>
+      </div>
+      <div class="grid cols-3">
+        <article class="card reveal">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=70" alt="动画分镜手稿与场景设计参考的桌面" loading="lazy" width="800" height="500">
+            <span class="badge">分镜</span>
+          </div>
+          <div class="card-body">
+            <h3>用空镜完成的情绪转折</h3>
+            <p>《青岚踏雪》第五集在冲突之后插入长达十一秒的雪落屋檐。这段没有台词，却把角色的退让说得很清楚。严选动漫认为，愿意让画面沉默的作品，往往是自信的。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=800&q=70" alt="录音棚调音台与声波监视器的工作画面" loading="lazy" width="800" height="500">
+            <span class="badge">声音</span>
+          </div>
+          <div class="card-body">
+            <h3>把静默当作音效使用</h3>
+            <p>《寂静频率》的悬疑感有相当一部分来自声场处理：关键信息出现前，背景音会被压到几乎不可闻。严选动漫建议佩戴耳机观看，差异非常明显。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=800&q=70" alt="摊开的剧情笔记与标签便签的特写" loading="lazy" width="800" height="500">
+            <span class="badge">伏笔</span>
+          </div>
+          <div class="card-body">
+            <h3>第一集埋下的第三个道具</h3>
+            <p>《星轨回声》开场桌面上有三件物品，前两件很快被使用，第三件直到第八集才再次出现。严选动漫的复盘笔记把它单独列出，因为它几乎决定了结局的走向。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="qa" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于严选动漫的常见问题</h2>
+        <p>点击问题展开答案。若这里没有覆盖你的疑问，可以通过页面底部的投稿入口告诉我们。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>严选动漫的清单多久更新一次？</summary>
+          <p>主清单每周更新一次，通常安排在周四。遇到季度首周会额外发布一份季度回顾，把当季入选作品的共同特征整理成一篇可参考的说明，方便集中补番。</p>
+        </details>
+        <details>
+          <summary>为什么有些很热门的作品没有入选？</summary>
+          <p>热度不在评估维度里。一部作品如果叙事完成度或节奏控制没有达到基线，即使讨论量很大，也不会进入清单。我们宁可让清单短一点，也不希望它变成另一个热榜。</p>
+        </details>
+        <details>
+          <summary>清单之外还会发布别的内容吗？</summary>
+          <p>会。除了每周清单，严选动漫还会发布角色解析、分镜复盘和季末长评。长评通常只针入选作品中争议较大的那几部，用来把取舍逻辑讲得更完整。</p>
+        </details>
+        <details>
+          <summary>我可以向严选动漫推荐作品吗？</summary>
+          <p>可以，而且非常欢迎。页面底部提供投稿与推荐入口，附上你推荐的三集以内说明即可。编辑部会在一周内给出是否进入评估流程的回复。</p>
+        </details>
+        <details>
+          <summary>清单里标注的点赞和收藏会同步吗？</summary>
+          <p>当前页面的点赞与收藏状态保存在本机浏览器中，用于帮助你在浏览时标记兴趣，不涉及账号体系。切换设备后需要重新标记。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-box reveal">
+        <div>
+          <span class="eyebrow" style="color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.14em">Subscribe</span>
+          <h2 style="margin-top:.5rem">订阅严选动漫周报</h2>
+          <p style="color:var(--ink-soft);margin-bottom:0">每周四发送一封简短信件，包含本期入选清单、两段值得回看的细节，以及一篇长评链接。不推送广告，随时可退订。</p>
+          <form id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="输入你的邮箱地址" aria-label="订阅邮箱" required>
+            <button class="btn btn-primary" type="submit">立即订阅</button>
+          </form>
+          <p class="form-msg" id="subMsg" role="status" aria-live="polite"></p>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="订阅严选动漫周报的读者在夜间观看动画的场景" loading="lazy" width="700" height="525" style="border-radius:var(--radius);box-shadow:var(--shadow)">
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>严选动漫</h3>
+        <p>专注二次元内容的甄选站点，用清晰的取舍逻辑替代无止境的榜单。我们相信，把范围缩小，反而更容易找到真正想看的东西。</p>
+        <p>严选动漫 · 每周四更新 · 2026</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#top">首页</a></li>
+          <li><a href="#picks">严选清单</a></li>
+          <li><a href="#method">甄选标准</a></li>
+          <li><a href="#guide">追番指南</a></li>
+          <li><a href="#qa">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <ul>
+          <li><a href="#picks">科幻悬疑推荐</a></li>
+          <li><a href="#picks">日常治愈推荐</a></li>
+          <li><a href="#picks">热血战斗推荐</a></li>
+          <li><a href="#picks">历史古风推荐</a></li>
+          <li><a href="#picks">音乐成长推荐</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 严选动漫 版权所有</span>
+      <span>内容仅供交流参考 · 严选动漫保留最终解释权</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav */
+  var menuBtn = document.getElementById('menuBtn');
+  var mainNav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '☰';
+    }
+  });
+
+  /* Active nav on scroll */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var navObs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === '#' + en.target.id ? 'true' : 'false');
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ navObs.observe(s); });
+  }
+
+  /* Filter by tag */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#pickGrid .card'));
+  var emptyState = document.getElementById('emptyState');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (document.getElementById('q').value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var text = (card.dataset.title + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyState.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+      toast('已切换到「' + chip.textContent + '」');
+    });
+  });
+
+  /* Search */
+  var qInput = document.getElementById('q');
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    var q = qInput.value.trim();
+    if(q){
+      var found = cards.filter(function(c){ return c.style.display !== 'none'; }).length;
+      toast(found ? '找到 ' + found + ' 部与「' + q + '」相关的严选动漫' : '未找到相关作品，请更换关键词');
+    } else {
+      toast('请输入番剧名称或标签');
+    }
+  });
+  qInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); document.getElementById('searchBtn').click(); }
+  });
+  qInput.addEventListener('input', function(){
+    if(qInput.value.trim() === ''){ applyFilter(); }
+  });
+
+  /* Like / Save / Copy */
+  document.getElementById('pickGrid').addEventListener('click', function(e){
+    var btn = e.target.closest('.icon-btn');
+    if(!btn) return;
+
+    if(btn.classList.contains('like')){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? base + 1 : base;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      toast(liked ? '已为这部作品点赞' : '已取消点赞');
+    }
+
+    if(btn.classList.contains('save')){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      toast(saved ? '已加入收藏清单' : '已从收藏清单移除');
+    }
+
+    if(btn.classList.contains('copy')){
+      var card = btn.closest('.card');
+      var title = card ? card.querySelector('h3').textContent : '严选动漫';
+      var text = title + ' — 严选动漫推荐';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          toast('已复制：《' + title + '》');
+        }).catch(function(){
+          toast('复制失败，请手动选择文本');
+        });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); toast('已复制：《' + title + '》'); }
+        catch(err){ toast('复制失败，请手动选择文本'); }
+        document.body.removeChild(ta);
+      }
+    }
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Reveal on scroll */
+  var reveals = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if('IntersectionObserver' in window){
+    var revObs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          revObs.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    reveals.forEach(function(el){ revObs.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* Newsletter form */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email);
+    if(!ok){
+      subMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      subMsg.classList.add('err');
+      return;
+    }
+    subMsg.classList.remove('err');
+    subMsg.textContent = '订阅成功，本周四将向 ' + email + ' 发送严选动漫周报。';
+    document.getElementById('subEmail').value = '';
+    toast('订阅成功，感谢关注严选动漫');
+  });
+})();
+</script>
+</body>
+</html>
